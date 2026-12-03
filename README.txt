@@ -1,23 +1,19 @@
-# Shopping Budget Optimizer Website
+Shopping Budget Optimizer — Algorithm Explorer
 
-## Run it
-1. Extract this ZIP file.
-2. Open the `Shopping_Budget_Website` folder.
-3. Double-click `index.html` (or right-click it and choose a browser).
-4. Change the budget or item list, then click **Compare all algorithms**.
+Open index.html in a browser to run locally. No installation is required.
 
-No Python, Flask, internet connection, or extra installation is required.
+Features:
+- Real-world problem description and motivation.
+- User-editable budget and product list.
+- Input validation.
+- Four selectable algorithm approaches with step-by-step explanations.
+- Time complexity, space complexity, and results.
+- Side-by-side comparison.
 
-## Files
-- `index.html` — page structure
-- `style.css` — page design
-- `script.js` — browser implementations of the four algorithms
+Complexities:
+- Brute Force: O(n * 2^n) time; O(n) auxiliary space for the current subset.
+- Divide and Conquer (meet-in-the-middle): approximately O(n * 2^(n/2) + 2^(n/2) log(2^(n/2))) time; O(n * 2^(n/2)) space when storing subset indices.
+- Dynamic Programming: O(nB) time and O(nB) space.
+- Greedy: O(n log n) time and O(n) space; not guaranteed optimal for 0/1 Knapsack.
 
-## Important project note
-This website runs the algorithms in JavaScript in your browser so it is easy to demonstrate. Your separate `main.py` remains the Python implementation for the programming assignment. The algorithms are:
-- Brute Force: checks every subset (exact).
-- Divide and Conquer: meet-in-the-middle (exact).
-- Dynamic Programming: 0/1 knapsack table (exact).
-- Greedy: sorts by value/price ratio (fast, but not always optimal).
-
-The Brute Force demo is limited to 22 items to keep the browser responsive.
+For GitHub Pages, upload index.html, style.css, and script.js to the repository root, then enable Pages from Settings.
